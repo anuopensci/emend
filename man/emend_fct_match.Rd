@@ -7,7 +7,7 @@
 emend_fct_match(.f, levels = NULL, chat = get_default_chat())
 }
 \arguments{
-\item{.f}{A factor.}
+\item{.f}{A vector of characters or a factor.}
 
 \item{levels}{The levels of the factor}
 

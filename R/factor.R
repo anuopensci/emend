@@ -67,7 +67,7 @@ print.emend_lvl_match <- function(x, ...) {
 }
 
 #' Match input factor to specified levels.
-#' @param .f A factor.
+#' @param .f A vector of characters or a factor.
 #' @param levels The levels of the factor
 #' @param chat A chat object defined by ellmer.
 #' @return A factor with levels matching the provided `levels` argument.
@@ -81,7 +81,7 @@ print.emend_lvl_match <- function(x, ...) {
 #' @export
 emend_fct_match <- function(.f, levels = NULL, chat = get_default_chat()) {
   dict <- emend_lvl_match(.f, levels, chat)
-  factor(unname(unclass(dict)[.f]), levels = levels)
+  factor(unname(unclass(dict)[as.character(.f)]), levels = levels)
 }
 
 #' Reorder the levels of the input factor in a meaningful way.
